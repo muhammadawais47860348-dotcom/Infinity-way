@@ -1,0 +1,6 @@
+{
+  "name": "Sunway Runner 3D",
+  "description": "A sunlit, natural-palette Full HD 3D subway runner featuring an educational First Level, endless Infinity Way loop, dynamic Modern-to-Future cities, four upgradeable characters, double-tap skateboard shield mechanics, and a chest/gear shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

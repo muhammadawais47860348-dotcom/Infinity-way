@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+:root {
+  --sun-sky-top: #4b9fd4;
+  --sun-sky-mid: #82c8ee;
+  --sun-sky-horizon: #dff1f9;
+  --sun-ivory: #f7f3ea;
+  --sun-linen: #efe9dc;
+  --sun-sandstone: #e2d8c5;
+  --sun-concrete: #c9c0b0;
+  --sun-earth: #8b7355;
+  --sun-bark: #5c4938;
+  --sun-espresso: #332d26;
+  --sun-pine: #2e5e3f;
+  --sun-leaf: #4e8a4f;
+  --sun-sage: #73a86b;
+  --sun-harbor: #2c6786;
+  --sun-steel: #3d7d9c;
+  --sun-terracotta: #c85a3f;
+  --sun-terracotta-dark: #a6462e;
+  --sun-amber: #d99b26;
+  --sun-amber-light: #f4cb62;
+  --sun-teal: #2c8a86;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--sun-sky-mid);
+  color: var(--sun-espresso);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  user-select: none;
+}
+
+.font-display {
+  font-family: "Barlow Condensed", "Plus Jakarta Sans", sans-serif;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.sun-surface {
+  background-color: rgba(247, 243, 234, 0.94);
+  border: 1px solid rgba(139, 115, 85, 0.28);
+  box-shadow: 0 12px 28px rgba(68, 56, 41, 0.16);
+}
+
+.sun-surface-soft {
+  background-color: rgba(247, 243, 234, 0.88);
+  border: 1px solid rgba(139, 115, 85, 0.22);
+  box-shadow: 0 6px 18px rgba(68, 56, 41, 0.14);
+}
+
+.sun-surface-warm {
+  background-color: #efe9dc;
+  border: 1px solid rgba(139, 115, 85, 0.26);
+}
+
+.sun-hud-text {
+  text-shadow: 0 1px 3px rgba(51, 45, 38, 0.42);
+}
+
+.sun-btn-primary {
+  background-color: var(--sun-terracotta);
+  color: var(--sun-ivory);
+  border: 1px solid rgba(110, 44, 28, 0.35);
+  box-shadow: 0 4px 0 #913b25, 0 8px 18px rgba(92, 48, 32, 0.25);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease, box-shadow 140ms ease;
+}
+
+.sun-btn-primary:hover {
+  background-color: #d66548;
+  transform: translateY(-1px);
+}
+
+.sun-btn-primary:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #913b25, 0 4px 10px rgba(92, 48, 32, 0.22);
+}
+
+.sun-btn-secondary {
+  background-color: var(--sun-pine);
+  color: var(--sun-ivory);
+  border: 1px solid rgba(36, 74, 49, 0.35);
+  box-shadow: 0 4px 0 #20462e, 0 8px 18px rgba(46, 94, 63, 0.22);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease, box-shadow 140ms ease;
+}
+
+.sun-btn-secondary:hover {
+  background-color: #366f4a;
+  transform: translateY(-1px);
+}
+
+.sun-btn-secondary:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #20462e, 0 4px 10px rgba(46, 94, 63, 0.18);
+}
+
+.sun-btn-ghost {
+  background-color: rgba(247, 243, 234, 0.92);
+  color: var(--sun-espresso);
+  border: 1px solid rgba(139, 115, 85, 0.28);
+  box-shadow: 0 2px 8px rgba(68, 56, 41, 0.12);
+  transition: background-color 140ms ease, transform 140ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sun-btn-ghost:hover {
+  background-color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.sun-btn-ghost:active {
+  transform: translateY(1px);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--sun-amber);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+.sun-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.sun-scroll::-webkit-scrollbar-track {
+  background: #e6dfd0;
+  border-radius: 6px;
+}
+
+.sun-scroll::-webkit-scrollbar-thumb {
+  background: #b8aa93;
+  border-radius: 6px;
+}
+
+.sun-scroll::-webkit-scrollbar-thumb:hover {
+  background: #9c8c73;
+}
